@@ -1,0 +1,13 @@
+[tool.ruff]
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "N", "SIM", "UP", PL]
+
+[tool.pylint.main]
+py-version = "3.12"
+score = true
+
+[tool.mypy]
+python-version = "3.12"
+strict = true
