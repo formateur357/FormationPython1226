@@ -1,0 +1,30 @@
+[
+  {
+    "titre": "Solaris",
+    "auteur": "Stanislas Lem",
+    "annee": 1961,
+    "prix": 7.2,
+    "stock": 5
+  },
+  {
+    "titre": "Ubik",
+    "auteur": "Philip K. Dick",
+    "annee": 1969,
+    "prix": 6.9,
+    "stock": 9
+  },
+  {
+    "titre": "Les Robots",
+    "auteur": "Isaac Asimov",
+    "annee": 1950,
+    "prix": 7.8,
+    "stock": 4
+  },
+  {
+    "titre": "Fahrenheit 451",
+    "auteur": "Ray Bradbury",
+    "annee": 1953,
+    "prix": 6.5,
+    "stock": 10
+  }
+]
