@@ -1,0 +1,6 @@
+2026-11-19 08:15:02 INFO emprunt Alice Dune
+2026-11-19 08:17:44 WARNING retard Bob Ubik 12 jours
+2026-11-19 09:02:10 ERROR quota Alice Solaris
+2026-11-19 09:30:00 INFO emprunt Bob Hyperion
+2026-11-19 10:01:33 INFO retour Alice Dune
+ligne mal formée
